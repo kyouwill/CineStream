@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineStream - Locadora Online de Filmes e Séries</title>
+    <link rel="preload" href="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" as="image">
+    <link rel="preload" href="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg" as="image">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">CineStream</a>
+            <ul class="navbar-nav">
+                <li><a class="nav-link" href="#catalogo">Catálogo</a></li>
+                <li><a class="nav-link" href="#suporte">Suporte</a></li>
+                <li><a class="nav-link" href="#login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="bg-primary text-white text-center py-5">
+        <h1>Bem-vindo à CineStream</h1>
+        <p>Alugue filmes e séries por apenas R$5-15. Streaming em HD!</p>
+        <a href="#catalogo" class="btn btn-light">Explorar Catálogo</a>
+    </header>
+
+    <section id="catalogo" class="container my-5">
+        <h2>Catálogo</h2>
+        <input type="text" id="busca" class="form-control mb-3" placeholder="Buscar filme...">
+        <div id="filmes" class="row">
+            <!-- Filmes carregados via JS -->
+        </div>
+    </section>
+
+    <section id="suporte" class="container my-5">
+        <h2>Atendimento</h2>
+        <p>Entre em contato via WhatsApp: <a href="https://wa.me/5511999999999">Clique aqui</a></p>
+        <form id="contato">
+            <div class="mb-3"><input type="email" class="form-control" placeholder="Seu e-mail" required></div>
+            <div class="mb-3"><textarea class="form-control" placeholder="Sua mensagem" required></textarea></div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+    </section>
+
+    <section id="login" class="container my-5">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <div class="mb-3"><input type="email" id="email" class="form-control" placeholder="E-mail" required></div>
+            <div class="mb-3"><input type="password" id="senha" class="form-control" placeholder="Senha" required></div>
+            <button type="submit" class="btn btn-primary">Entrar</button>
+        </form>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2023 CineStream. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
